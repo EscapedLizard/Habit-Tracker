@@ -8,7 +8,6 @@ public class HabitTrackerApp {
         Scanner input = new Scanner(System.in);
         ArrayList<String> habits = new ArrayList<>();
 
-
         while (true) {
             System.out.println("1) Add habit");
             System.out.println("2) Delete habit");
@@ -35,4 +34,4 @@ public class HabitTrackerApp {
             }
         }
     }
-    }
+}
